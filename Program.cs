@@ -22,12 +22,7 @@ R.CreateGame()
  .AddModule<DebugModule>()
 #endif
  .SetStartingScene<Splash>()
- .SetWindowOptions(
-	 new WindowOptions("Minesweeper BASIC", 960, 550)
-	 {
-		 resizable = false
-	 }
- )
+ .SetWindowOptions(new WindowOptions("Minesweeper BASIC", 960, 540))
  .LoadingAssets(async progress =>
 	 {
 		 UIPrefab.Add<Button>(string.Empty, ButtonPrefab);

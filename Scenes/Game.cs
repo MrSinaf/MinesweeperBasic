@@ -67,6 +67,8 @@ public class Game(Vector2Int size, int nBomb) : Scene
 		tileOpenLeft = size.x * size.y - nBomb;
 		
 		world.camera.position = size * TILE_SIZE * 0.5F;
+		world.camera.resolution = new Vector2(960, 540);
+		world.camera.resolutionAuto = true;
 		world.AddObject(map = new Map(size));
 	}
 	
